@@ -68,7 +68,7 @@ Open [http://localhost:3000](http://localhost:3000) in your web browser.
 
 ## Security & Governance
 
-- **Reporting**: For vulnerability reports, please refer to [SECURITY.md](SECURITY.md) or email **sebastian.rousseau@gmail.com**.
+- **Reporting**: For vulnerability reports, please refer to [SECURITY.md](SECURITY.md) or use [GitHub private reporting](https://github.com/sebastienrousseau/code-editor/security/advisories/new).
 - **Static Delivery**: Zero server-side attack surface; code executes entirely within the client's browser sandbox.
 - **Commit Signatures**: All commits and tags are cryptographically signed with SSH/GPG.
 

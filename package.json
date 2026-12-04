@@ -2,7 +2,7 @@
   "name": "@sebastienrousseau/code-editor",
   "version": "0.0.1",
   "description": "A clean, browser-based code and diff editor built on Monaco Editor with multi-language syntax highlighting and theme customization",
-  "author": "Sebastien Rousseau <sebastian.rousseau@gmail.com> (https://sebastienrousseau.com/)",
+  "author": "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com> (https://sebastienrousseau.com/)",
   "license": "Apache-2.0 OR MIT",
   "homepage": "https://sebastienrousseau.com/code-editor/",
   "repository": {
