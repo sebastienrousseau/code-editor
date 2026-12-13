@@ -6,7 +6,8 @@
 
 | Version | Supported |
 |:--------|:---------:|
-| 0.0.x | Yes |
+| 0.0.2 | Yes |
+| < 0.0.2 | No |
 
 ## Reporting a Vulnerability
 
@@ -25,10 +26,4 @@ Expect an initial response within 48 hours. A fix or mitigation plan will follow
 
 ## Commit Integrity
 
-All commits on the main branch are signed, and releases are signed tags. The release-signing key is published in [`KEYS.asc`](KEYS.asc):
-
-```text
-4B7F16C909C7A8EE9BED338A4F047EDF5F90F638
-```
-
-Signing key `Sebastien Rousseau <sebastian.rousseau@gmail.com>`, ed25519, signing-only, expires 2028-08-16. Verify the fingerprint out of band before trusting it.
+All commits on the `main` branch are cryptographically signed, and releases are signed annotated Git tags (`gpg.format=ssh`). Public SSH signing keys for maintainer verification are published at <https://github.com/sebastienrousseau.keys>.

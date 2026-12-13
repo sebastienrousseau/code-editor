@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.2] - 2026-12-13
+
+### Fixed
+
+- Update `SECURITY.md` supported version matrix and replace the broken `KEYS.asc` link and legacy PGP fingerprint with the active OpenSSH signing verification endpoint (`https://github.com/sebastienrousseau.keys`).
+
 ## [0.0.1] - 2026-12-13
 
 ### Added
