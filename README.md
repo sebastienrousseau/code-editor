@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sebastienrousseau/code-editor/actions"><img src="https://img.shields.io/github/actions/workflow/status/sebastienrousseau/code-editor/deploy.yml?branch=master&style=for-the-badge&logo=github" alt="Build Status" /></a>
+  <a href="https://github.com/sebastienrousseau/code-editor/actions"><img src="https://img.shields.io/github/actions/workflow/status/sebastienrousseau/code-editor/deploy.yml?branch=main&style=for-the-badge&logo=github" alt="Build Status" /></a>
   <a href="https://sebastienrousseau.com/code-editor/"><img src="https://img.shields.io/badge/demo-sebastienrousseau.com-brightgreen.svg?style=for-the-badge&logo=googlechrome" alt="Live Demo" /></a>
   <a href="LICENSE-APACHE"><img src="https://img.shields.io/badge/license-Apache--2.0%20OR%20MIT-blue.svg?style=for-the-badge" alt="License: Apache-2.0 OR MIT" /></a>
   <a href="#requirements"><img src="https://img.shields.io/badge/node->=%2018.0.0-93450a.svg?style=for-the-badge&logo=node.js" alt="Node >= 18.0.0" /></a>
@@ -17,12 +17,12 @@
 
 ## Contents
 
-- [Overview](#overview) — What is this project?
-- [Quick Start](#quick-start) — Run locally in seconds
-- [Features](#features) — Code editing, diffing, and themes
-- [Requirements](#requirements) — Runtime and browser compatibility
-- [Security & Governance](#security--governance) — Security policy and vulnerability reporting
-- [Author & License](#author--license) — Open source dual license
+- [Overview](#overview): What is this project?
+- [Quick Start](#quick-start): Run locally in seconds
+- [Features](#features): Code editing, diffing, and themes
+- [Requirements](#requirements): Runtime and browser compatibility
+- [Security & Governance](#security--governance): Security policy and vulnerability reporting
+- [Author & License](#author--license): Open source dual license
 
 ---
 
